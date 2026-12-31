@@ -30,3 +30,18 @@ The inbox shows the delivery address below each subject. In the reply editor, th
 | ![Mobile inbox with addresses from two domains](screenshots/mobile.png) | ![Reply editor with friends@example.net selected as the sender](screenshots/reply.png) |
 
 The screenshots show the English web interface with fictional messages and example domains.
+
+## Product preview gallery
+
+The gallery illustrates the current project preview using fictional data. The public release and setup guide are still in preparation. The memory figure is the approximate application process usage, not the required VPS RAM.
+
+![One inbox for all your projects](media/gallery/01-projects.png)
+
+![All your domains side by side](media/gallery/02-inbox.png)
+
+![Telegram notifications for rare incoming email](media/gallery/03-telegram.png)
+
+![Optional AI-agent access](media/gallery/04-agent.png)
+
+![A compact mail server running on your VPS](media/gallery/05-server.png)
+
